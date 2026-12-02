@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [642](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [657](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [409](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [80](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [81](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [53](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [42](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [25](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-01` **duplicati/duplicati** — [Run a backup when the drive that holds its destination is connected](https://github.com/duplicati/duplicati/pull/8098)
-- `2026-12-01` **duplicati/ngclient** — [Show files missing from the source in restore](https://github.com/duplicati/ngclient/pull/940)
-- `2026-11-30` **motioneye-project/motioneye** — [feat(smb): mount SMB shares without running motionEye as root](https://github.com/motioneye-project/motioneye/pull/3568)
+- `2026-12-02` **duplicati/duplicati** — [Build the text of a timed query only when it is logged](https://github.com/duplicati/duplicati/pull/8120)
+- `2026-12-02` **motioneye-project/motioneye** — [feat: ask search engines not to index motionEye, with X-Robots-Tag](https://github.com/motioneye-project/motioneye/pull/3586)
+- `2026-12-01` **duplicati/ngclient** — [Use Signal Forms for onboarding connection link selection](https://github.com/duplicati/ngclient/pull/934)
 - `2026-11-30` **shipuicom/core** — [Fix tooltip re-entry during delayed cleanup](https://github.com/shipuicom/core/pull/31)
 - `2026-11-28` **vuejs/router** — [docs: fix npm typo in README badge](https://github.com/vuejs/router/pull/2976)
 - `2026-11-27` **duplicati/documentation** — [Say which canary features are also in stable 2.4.1.1](https://github.com/duplicati/documentation/pull/58)
 - `2026-11-24` **aletheia-works/.github** — [fix(workflows): stop OpenTofu runs on a lost state and keep plans from cancelling applies](https://github.com/aletheia-works/.github/pull/96)
 - `2026-11-24` **aletheia-works/formicarium** — [fix(showcase): build libtasn1 for GnuTLS and drop the 3.8.13 pin](https://github.com/aletheia-works/formicarium/pull/317)
 
-<sub>2,482 merged PRs to other projects · updated 2026-12-01 by GitHub Actions</sub>
+<sub>2,498 merged PRs to other projects · updated 2026-12-02 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
