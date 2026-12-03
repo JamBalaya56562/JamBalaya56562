@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jam Balaya&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 2813, Total PRs: 3722, Total Issues: 61, Contributed to (last year): 71</desc>
+        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 2826, Total PRs: 3733, Total Issues: 61, Contributed to (last year): 71</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.24125120718712;
+        stroke-dashoffset: 82.24064317771398;
       }
     }
   
