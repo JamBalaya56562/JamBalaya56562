@@ -13,25 +13,23 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [667](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [423](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [684](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [434](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [81](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [53](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [42](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/formicarium](https://github.com/aletheia-works/formicarium) | 1 | [25](https://github.com/aletheia-works/formicarium/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/174013426?v=4&s=40" width="20" height="20" alt=""> | [shipuicom/core](https://github.com/shipuicom/core) | 48 | [1](https://github.com/shipuicom/core/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/6128107?v=4&s=40" width="20" height="20" alt=""> | [vuejs/router](https://github.com/vuejs/router) | 4.7k | [1](https://github.com/vuejs/router/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-03` **duplicati/ngclient** — [Use Signal Forms for the tray icon login toggle](https://github.com/duplicati/ngclient/pull/952)
-- `2026-12-03` **duplicati/duplicati** — [Test a WebDAV folder with brackets in its name](https://github.com/duplicati/duplicati/pull/8133)
+- `2026-12-04` **duplicati/duplicati** — [Test every BackendTool command against a local folder](https://github.com/duplicati/duplicati/pull/8158)
+- `2026-12-04` **duplicati/ngclient** — [Remove individual waiting tasks from the Runner queue](https://github.com/duplicati/ngclient/pull/969)
 - `2026-12-02` **motioneye-project/motioneye** — [feat: ask search engines not to index motionEye, with X-Robots-Tag](https://github.com/motioneye-project/motioneye/pull/3586)
 - `2026-11-30` **shipuicom/core** — [Fix tooltip re-entry during delayed cleanup](https://github.com/shipuicom/core/pull/31)
 - `2026-11-28` **vuejs/router** — [docs: fix npm typo in README badge](https://github.com/vuejs/router/pull/2976)
 - `2026-11-27` **duplicati/documentation** — [Say which canary features are also in stable 2.4.1.1](https://github.com/duplicati/documentation/pull/58)
-- `2026-11-24` **aletheia-works/.github** — [fix(workflows): stop OpenTofu runs on a lost state and keep plans from cancelling applies](https://github.com/aletheia-works/.github/pull/96)
-- `2026-11-24` **aletheia-works/formicarium** — [fix(showcase): build libtasn1 for GnuTLS and drop the 3.8.13 pin](https://github.com/aletheia-works/formicarium/pull/317)
 
-<sub>2,522 merged PRs to other projects · updated 2026-12-04 by GitHub Actions</sub>
+<sub>2,537 merged PRs to other projects · updated 2026-12-05 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
