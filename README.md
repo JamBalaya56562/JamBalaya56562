@@ -13,8 +13,8 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [696](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [442](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.2k | [708](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [448](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [84](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [42](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/174013426?v=4&s=40" width="20" height="20" alt=""> | [shipuicom/core](https://github.com/shipuicom/core) | 48 | [1](https://github.com/shipuicom/core/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
@@ -22,14 +22,14 @@
 
 **🆕 Latest merged pull requests**
 
+- `2026-12-06` **duplicati/duplicati** — [Test that a folder with a Firefox style lock link backs up repeatedly](https://github.com/duplicati/duplicati/pull/8186)
+- `2026-12-06` **duplicati/ngclient** — [Allow running commands without a saved backup](https://github.com/duplicati/ngclient/pull/986)
 - `2026-12-05` **motioneye-project/motioneye** — [docs(docker): explain how to pass the camera devices to the container](https://github.com/motioneye-project/motioneye/pull/3587)
-- `2026-12-05` **duplicati/ngclient** — [Warn when a direct backup source path cannot be verified](https://github.com/duplicati/ngclient/pull/978)
-- `2026-12-05` **duplicati/duplicati** — [Test that a failed Storj upload reports why](https://github.com/duplicati/duplicati/pull/8173)
 - `2026-11-30` **shipuicom/core** — [Fix tooltip re-entry during delayed cleanup](https://github.com/shipuicom/core/pull/31)
 - `2026-11-28` **vuejs/router** — [docs: fix npm typo in README badge](https://github.com/vuejs/router/pull/2976)
 - `2026-11-27` **duplicati/documentation** — [Say which canary features are also in stable 2.4.1.1](https://github.com/duplicati/documentation/pull/58)
 
-<sub>2,424 merged PRs to other projects · updated 2026-12-06 by GitHub Actions</sub>
+<sub>2,440 merged PRs to other projects · updated 2026-12-07 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
