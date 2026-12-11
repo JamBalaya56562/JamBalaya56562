@@ -13,23 +13,24 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [745](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [759](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [456](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [85](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [42](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/coi-serviceworker](https://github.com/aletheia-works/coi-serviceworker) | 0 | [3](https://github.com/aletheia-works/coi-serviceworker/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/174013426?v=4&s=40" width="20" height="20" alt=""> | [shipuicom/core](https://github.com/shipuicom/core) | 48 | [1](https://github.com/shipuicom/core/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/6128107?v=4&s=40" width="20" height="20" alt=""> | [vuejs/router](https://github.com/vuejs/router) | 4.7k | [1](https://github.com/vuejs/router/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-10` **duplicati/duplicati** — [Look for the quota message ID in the quota tests](https://github.com/duplicati/duplicati/pull/8258)
+- `2026-12-11` **aletheia-works/coi-serviceworker** — [ci(release): drop release-as and the ci notes section now that 0.2.1 is tagged](https://github.com/aletheia-works/coi-serviceworker/pull/5)
+- `2026-12-11` **duplicati/duplicati** — [Keep the test events of the periodic output test alive](https://github.com/duplicati/duplicati/pull/8269)
 - `2026-12-10` **duplicati/ngclient** — [Preserve credentials when saving a backup destination as a connection string](https://github.com/duplicati/ngclient/pull/996)
 - `2026-12-09` **motioneye-project/motioneye** — [fix(ui): let a finger drag the sliders](https://github.com/motioneye-project/motioneye/pull/3585)
 - `2026-11-30` **shipuicom/core** — [Fix tooltip re-entry during delayed cleanup](https://github.com/shipuicom/core/pull/31)
 - `2026-11-28` **vuejs/router** — [docs: fix npm typo in README badge](https://github.com/vuejs/router/pull/2976)
 - `2026-11-27` **duplicati/documentation** — [Say which canary features are also in stable 2.4.1.1](https://github.com/duplicati/documentation/pull/58)
 
-<sub>2,163 merged PRs to other projects · updated 2026-12-10 by GitHub Actions</sub>
+<sub>2,180 merged PRs to other projects · updated 2026-12-11 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
