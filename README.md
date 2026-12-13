@@ -31,7 +31,7 @@
 - `2026-12-11` **motioneye-project/motioneye** — [fix(rtsp): put the space after the camera's name, not before it](https://github.com/motioneye-project/motioneye/pull/3594)
 - `2026-12-10` **duplicati/ngclient** — [Preserve credentials when saving a backup destination as a connection string](https://github.com/duplicati/ngclient/pull/996)
 
-<sub>2,202 merged PRs to other projects · updated 2026-12-12 by GitHub Actions</sub>
+<sub>2,202 merged PRs to other projects · updated 2026-12-13 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
