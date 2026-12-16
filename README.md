@@ -13,7 +13,7 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [794](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [799](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [459](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [86](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [49](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
@@ -22,7 +22,7 @@
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-15` **duplicati/duplicati** — [Drop the Internet Explorer 10 flexbox properties from the ngax styles](https://github.com/duplicati/duplicati/pull/8339)
+- `2026-12-16` **duplicati/duplicati** — [Use overflow-wrap instead of word-wrap in the ngax styles](https://github.com/duplicati/duplicati/pull/8349)
 - `2026-12-14` **duplicati/streamutil** — [Keep a cancellation by the caller a cancellation](https://github.com/duplicati/streamutil/pull/14)
 - `2026-12-14` **duplicati/ngclient** — [Reorder waiting tasks in the Runner queue](https://github.com/duplicati/ngclient/pull/1004)
 - `2026-12-13` **aletheia-works/vivarium** — [chore(previews): retire the motionEye 3524 preview](https://github.com/aletheia-works/vivarium/pull/786)
@@ -31,7 +31,7 @@
 - `2026-12-12` **aletheia-works/formicarium** — [feat(infra): manage secret scanning and Dependabot security updates in OpenTofu](https://github.com/aletheia-works/formicarium/pull/335)
 - `2026-12-12` **aletheia-works/coi-serviceworker** — [feat(infra): manage secret scanning and Dependabot security updates in OpenTofu](https://github.com/aletheia-works/coi-serviceworker/pull/10)
 
-<sub>2,247 merged PRs to other projects · updated 2026-12-15 by GitHub Actions</sub>
+<sub>2,252 merged PRs to other projects · updated 2026-12-16 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
