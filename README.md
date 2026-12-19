@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [816](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [460](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [92](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.3k | [824](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [464](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [94](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [49](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/streamutil](https://github.com/duplicati/streamutil) | 0 | [9](https://github.com/duplicati/streamutil/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/coi-serviceworker](https://github.com/aletheia-works/coi-serviceworker) | 0 | [5](https://github.com/aletheia-works/coi-serviceworker/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-17` **duplicati/duplicati** — [Use kebab-case element IDs in ngax](https://github.com/duplicati/duplicati/pull/8381)
-- `2026-12-17` **duplicati/ngclient** — [Add a button to restart the server on the About page](https://github.com/duplicati/ngclient/pull/1008)
-- `2026-12-17` **motioneye-project/motioneye** — [feat(api): show the motioneye.conf settings at GET /settings/](https://github.com/motioneye-project/motioneye/pull/3592)
+- `2026-12-18` **motioneye-project/motioneye** — [fix(config): answer 404 when removing or testing a camera that does not exist](https://github.com/motioneye-project/motioneye/pull/3606)
+- `2026-12-18` **google/go-github** — [feat: Add organization campaigns endpoints](https://github.com/google/go-github/pull/4794)
+- `2026-12-18` **duplicati/ngclient** — [Add the pause on metered connections to the settings](https://github.com/duplicati/ngclient/pull/1012)
+- `2026-12-18` **duplicati/duplicati** — [Add a RAID 0 backend that spreads the remote files over destinations](https://github.com/duplicati/duplicati/pull/8388)
 - `2026-12-14` **duplicati/streamutil** — [Keep a cancellation by the caller a cancellation](https://github.com/duplicati/streamutil/pull/14)
 - `2026-12-13` **aletheia-works/vivarium** — [chore(previews): retire the motionEye 3524 preview](https://github.com/aletheia-works/vivarium/pull/786)
 - `2026-12-13` **duplicati/documentation** — [Say that only the Native and WMI snapshot providers are left](https://github.com/duplicati/documentation/pull/64)
 - `2026-12-12` **aletheia-works/paludarium** — [feat(infra): manage secret scanning and Dependabot security updates in OpenTofu](https://github.com/aletheia-works/paludarium/pull/1469)
-- `2026-12-12` **aletheia-works/formicarium** — [feat(infra): manage secret scanning and Dependabot security updates in OpenTofu](https://github.com/aletheia-works/formicarium/pull/335)
 
-<sub>2,276 merged PRs to other projects · updated 2026-12-18 by GitHub Actions</sub>
+<sub>2,292 merged PRs to other projects · updated 2026-12-19 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
