@@ -15,23 +15,23 @@
 | :-: | :-- | --: | --: |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [832](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [464](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [94](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [65](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.7k | [97](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [68](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [49](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/streamutil](https://github.com/duplicati/streamutil) | 0 | [9](https://github.com/duplicati/streamutil/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-19` **google/go-github** — [docs: Deprecate `Assignee` in `CreateIssueRequest` and `UpdateIssueRequest`](https://github.com/google/go-github/pull/4806)
+- `2026-12-20` **google/go-github** — [feat!: Add user Copilot Space and resources endpoints](https://github.com/google/go-github/pull/4805)
+- `2026-12-20` **motioneye-project/motioneye** — [fix(config): read Test Email's smtp_tls as a saved notification reads it](https://github.com/motioneye-project/motioneye/pull/3607)
 - `2026-12-19` **duplicati/duplicati** — [Make the slow Storj transfer test independent of runner speed](https://github.com/duplicati/duplicati/pull/8416)
 - `2026-12-18` **duplicati/ngclient** — [Add the pause on metered connections to the settings](https://github.com/duplicati/ngclient/pull/1012)
-- `2026-12-18` **motioneye-project/motioneye** — [fix(config): answer 404 when removing or testing a camera that does not exist](https://github.com/motioneye-project/motioneye/pull/3606)
 - `2026-12-14` **duplicati/streamutil** — [Keep a cancellation by the caller a cancellation](https://github.com/duplicati/streamutil/pull/14)
 - `2026-12-13` **aletheia-works/vivarium** — [chore(previews): retire the motionEye 3524 preview](https://github.com/aletheia-works/vivarium/pull/786)
 - `2026-12-13` **duplicati/documentation** — [Say that only the Native and WMI snapshot providers are left](https://github.com/duplicati/documentation/pull/64)
 - `2026-12-12` **aletheia-works/paludarium** — [feat(infra): manage secret scanning and Dependabot security updates in OpenTofu](https://github.com/aletheia-works/paludarium/pull/1469)
 
-<sub>2,308 merged PRs to other projects · updated 2026-12-20 by GitHub Actions</sub>
+<sub>2,314 merged PRs to other projects · updated 2026-12-21 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
