@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [899](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [469](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [916](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [475](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.8k | [97](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [78](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [57](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [83](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [60](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/streamutil](https://github.com/duplicati/streamutil) | 0 | [9](https://github.com/duplicati/streamutil/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
+- `2026-12-25` **google/go-github** — [feat: Add `Sponsorship` and `Enterprise` to `SponsorshipEvent`](https://github.com/google/go-github/pull/4835)
+- `2026-12-25` **duplicati/sharpaescrypt** — [Fix the end of the data missing if it is written in parts](https://github.com/duplicati/sharpaescrypt/pull/2)
+- `2026-12-25` **duplicati/documentation** — [Describe running several tasks at the same time](https://github.com/duplicati/documentation/pull/75)
+- `2026-12-25` **duplicati/ngclient** — [Mark the versions that lack unreadable files when restoring](https://github.com/duplicati/ngclient/pull/1026)
+- `2026-12-25` **duplicati/duplicati** — [Keep unpaired surrogates in file names on Windows](https://github.com/duplicati/duplicati/pull/8530)
 - `2026-12-25` **aletheia-works/.github** — [feat(github-org): allow golangci/golangci-lint-action org-wide](https://github.com/aletheia-works/.github/pull/104)
 - `2026-12-25` **aletheia-works/go-github** — [chore!: Rename the module to `github.com/aletheia-works/go-github`](https://github.com/aletheia-works/go-github/pull/1)
-- `2026-12-25` **google/go-github** — [test: Avoid a nil dereference that crashes Windows CI](https://github.com/google/go-github/pull/4860)
-- `2026-12-24` **duplicati/duplicati** — [Say who runs the backup when a snapshot is not allowed](https://github.com/duplicati/duplicati/pull/8544)
-- `2026-12-22` **duplicati/ngclient** — [Add the RAID 0 destination](https://github.com/duplicati/ngclient/pull/1013)
-- `2026-12-22` **duplicati/documentation** — [Describe the command line tool destination](https://github.com/duplicati/documentation/pull/73)
 - `2026-12-21` **hverlin/mise-vscode** — [fix(tasks): do not report a task that only starts daemons as empty](https://github.com/hverlin/mise-vscode/pull/411)
-- `2026-12-20` **motioneye-project/motioneye** — [fix(config): read Test Email's smtp_tls as a saved notification reads it](https://github.com/motioneye-project/motioneye/pull/3607)
 
-<sub>2,407 merged PRs to other projects · updated 2026-12-25 by GitHub Actions</sub>
+<sub>2,439 merged PRs to other projects · updated 2026-12-26 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
