@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [932](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [951](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [478](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.8k | [97](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [88](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [60](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [93](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [61](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/streamutil](https://github.com/duplicati/streamutil) | 0 | [9](https://github.com/duplicati/streamutil/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-26` **google/go-github** — [feat: Add support for comparing the dependencies of two commits](https://github.com/google/go-github/pull/4875)
-- `2026-12-26` **duplicati/duplicati** — [Report errors in the DatabaseTool and the ConfigureTool](https://github.com/duplicati/duplicati/pull/8572)
+- `2026-12-27` **duplicati/duplicati** — [Do not write listings to the job log](https://github.com/duplicati/duplicati/pull/8629)
+- `2026-12-27` **google/go-github** — [feat: Add support for listing Dependabot alerts of an enterprise](https://github.com/google/go-github/pull/4891)
+- `2026-12-27` **duplicati/documentation** — [Correct the migration from user to Windows service](https://github.com/duplicati/documentation/pull/78)
 - `2026-12-26` **duplicati/ngclient** — [Restore to the original location after a folder was picked](https://github.com/duplicati/ngclient/pull/1028)
 - `2026-12-25` **duplicati/sharpaescrypt** — [Fix the end of the data missing if it is written in parts](https://github.com/duplicati/sharpaescrypt/pull/2)
-- `2026-12-25` **duplicati/documentation** — [Describe running several tasks at the same time](https://github.com/duplicati/documentation/pull/75)
 - `2026-12-25` **aletheia-works/.github** — [feat(github-org): allow golangci/golangci-lint-action org-wide](https://github.com/aletheia-works/.github/pull/104)
-- `2026-12-25` **aletheia-works/go-github** — [chore!: Rename the module to `github.com/aletheia-works/go-github`](https://github.com/aletheia-works/go-github/pull/1)
 - `2026-12-21` **hverlin/mise-vscode** — [fix(tasks): do not report a task that only starts daemons as empty](https://github.com/hverlin/mise-vscode/pull/411)
+- `2026-12-20` **motioneye-project/motioneye** — [fix(config): read Test Email's smtp_tls as a saved notification reads it](https://github.com/motioneye-project/motioneye/pull/3607)
 
-<sub>2,463 merged PRs to other projects · updated 2026-12-27 by GitHub Actions</sub>
+<sub>2,487 merged PRs to other projects · updated 2026-12-28 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
