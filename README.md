@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [973](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [981](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [478](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [100](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.8k | [97](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.8k | [98](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [61](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [19](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [32](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2026-12-31` **aletheia-works/.github** — [refactor(ci)!: retire unused Dependabot bot-key fallback](https://github.com/aletheia-works/.github/pull/130)
+- `2027-01-01` **aletheia-works/.github** — [ci(opentofu): migrate local pull request plans to OIDC](https://github.com/aletheia-works/.github/pull/143)
+- `2026-12-31` **motioneye-project/motioneye** — [fix(media): answer 404 for a movie or picture that is not there](https://github.com/motioneye-project/motioneye/pull/3612)
+- `2026-12-31` **duplicati/duplicati** — [Show the lock expiration in UTC when a locked version is not deleted](https://github.com/duplicati/duplicati/pull/8701)
 - `2026-12-31` **aletheia-works/vivarium** — [ci: migrate remaining bot authentication to OIDC](https://github.com/aletheia-works/vivarium/pull/832)
 - `2026-12-31` **aletheia-works/paludarium** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/paludarium/pull/2179)
 - `2026-12-30` **aletheia-works/formicarium** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/formicarium/pull/383)
 - `2026-12-30` **google/go-github** — [feat: Add support for code scanning autofix](https://github.com/google/go-github/pull/4937)
 - `2026-12-30` **aletheia-works/coi-serviceworker** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/coi-serviceworker/pull/28)
-- `2026-12-30` **duplicati/duplicati** — [Use the Windows Credential Manager without a package](https://github.com/duplicati/duplicati/pull/8682)
-- `2026-12-29` **aws-actions/aws-lambda-deploy** — [docs: correct publish input default to false in README](https://github.com/aws-actions/aws-lambda-deploy/pull/72)
 
-<sub>2,542 merged PRs to other projects · updated 2026-12-31 by GitHub Actions</sub>
+<sub>2,564 merged PRs to other projects · updated 2027-01-01 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
