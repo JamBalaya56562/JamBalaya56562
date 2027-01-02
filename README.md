@@ -13,25 +13,25 @@
 <!--START_SECTION:prs-->
 | | Repository | ⭐ Stars | Merged PRs |
 | :-: | :-- | --: | --: |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [981](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [478](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/duplicati](https://github.com/duplicati/duplicati) | 15.4k | [989](https://github.com/duplicati/duplicati/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/ngclient](https://github.com/duplicati/ngclient) | 16 | [480](https://github.com/duplicati/ngclient/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/1342004?v=4&s=40" width="20" height="20" alt=""> | [google/go-github](https://github.com/google/go-github) | 11.4k | [100](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/101178162?v=4&s=40" width="20" height="20" alt=""> | [motioneye-project/motioneye](https://github.com/motioneye-project/motioneye) | 4.8k | [98](https://github.com/motioneye-project/motioneye/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 | <img src="https://avatars.githubusercontent.com/u/8270231?v=4&s=40" width="20" height="20" alt=""> | [duplicati/documentation](https://github.com/duplicati/documentation) | 5 | [61](https://github.com/duplicati/documentation/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
-| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [32](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/.github](https://github.com/aletheia-works/.github) | 0 | [44](https://github.com/aletheia-works/.github/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
+| <img src="https://avatars.githubusercontent.com/u/277398715?v=4&s=40" width="20" height="20" alt=""> | [aletheia-works/paludarium](https://github.com/aletheia-works/paludarium) | 3 | [37](https://github.com/aletheia-works/paludarium/pulls?q=is%3Apr+author%3AJamBalaya56562+is%3Amerged) |
 
 **🆕 Latest merged pull requests**
 
-- `2027-01-01` **aletheia-works/.github** — [ci(opentofu): migrate local pull request plans to OIDC](https://github.com/aletheia-works/.github/pull/143)
+- `2027-01-02` **aletheia-works/paludarium** — [refactor(exec): tell the owner of a program's mount from the walk's start](https://github.com/aletheia-works/paludarium/pull/2252)
+- `2027-01-02` **aletheia-works/vivarium** — [ci(aws): remove retired state backup workflow](https://github.com/aletheia-works/vivarium/pull/838)
+- `2027-01-02` **aletheia-works/formicarium** — [ci(aws): remove retired state backup workflow](https://github.com/aletheia-works/formicarium/pull/388)
+- `2027-01-02` **aletheia-works/.github** — [feat(opentofu): add shared OIDC AWS state action](https://github.com/aletheia-works/.github/pull/155)
+- `2027-01-01` **duplicati/ngclient** — [Update dependencies](https://github.com/duplicati/ngclient/pull/1034)
+- `2027-01-01` **duplicati/duplicati** — [Test the MySQL source against MySQL and MariaDB in containers](https://github.com/duplicati/duplicati/pull/8744)
+- `2027-01-01` **gh-api-oss/go-github** — [chore: Run tests on main and remove the auto-close workflows](https://github.com/gh-api-oss/go-github/pull/2)
 - `2026-12-31` **motioneye-project/motioneye** — [fix(media): answer 404 for a movie or picture that is not there](https://github.com/motioneye-project/motioneye/pull/3612)
-- `2026-12-31` **duplicati/duplicati** — [Show the lock expiration in UTC when a locked version is not deleted](https://github.com/duplicati/duplicati/pull/8701)
-- `2026-12-31` **aletheia-works/vivarium** — [ci: migrate remaining bot authentication to OIDC](https://github.com/aletheia-works/vivarium/pull/832)
-- `2026-12-31` **aletheia-works/paludarium** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/paludarium/pull/2179)
-- `2026-12-30` **aletheia-works/formicarium** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/formicarium/pull/383)
-- `2026-12-30` **google/go-github** — [feat: Add support for code scanning autofix](https://github.com/google/go-github/pull/4937)
-- `2026-12-30` **aletheia-works/coi-serviceworker** — [ci: migrate bot authentication to OIDC](https://github.com/aletheia-works/coi-serviceworker/pull/28)
 
-<sub>2,564 merged PRs to other projects · updated 2027-01-01 by GitHub Actions</sub>
+<sub>2,624 merged PRs to other projects · updated 2027-01-02 by GitHub Actions</sub>
 <!--END_SECTION:prs-->
 
 ## ⚡ Tech Stack
